@@ -1,0 +1,12 @@
+{
+    "active_profile": "默认",
+    "profiles": [
+        {
+            "host": "198.18.0.18",
+            "name": "默认",
+            "password": "",
+            "port": "22",
+            "user": "root"
+        }
+    ]
+}

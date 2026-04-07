@@ -1,0 +1,5 @@
+ToolSet: 11.0 w64 (local)@D:\Clion\CLion 2025.1.3\bin\mingw
+Ninja: 1.12.1@D:\Clion\CLion 2025.1.3\bin\ninja\win\x64\ninja.exe
+Options: 
+
+Options:-DCMAKE_MAKE_PROGRAM=D:/Clion/CLion 2025.1.3/bin/ninja/win/x64/ninja.exe

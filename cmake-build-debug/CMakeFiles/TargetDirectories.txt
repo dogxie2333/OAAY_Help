@@ -1,0 +1,5 @@
+D:/JetBrainsProjects/Clion_Projects/OAAY_Help/cmake-build-debug/CMakeFiles/OAAY_Help.dir
+D:/JetBrainsProjects/Clion_Projects/OAAY_Help/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/JetBrainsProjects/Clion_Projects/OAAY_Help/cmake-build-debug/CMakeFiles/rebuild_cache.dir
+D:/JetBrainsProjects/Clion_Projects/OAAY_Help/cmake-build-debug/CMakeFiles/OAAY_Help_autogen_timestamp_deps.dir
+D:/JetBrainsProjects/Clion_Projects/OAAY_Help/cmake-build-debug/CMakeFiles/OAAY_Help_autogen.dir

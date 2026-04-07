@@ -1,0 +1,78 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "OAAY_Help",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "OAAY_Help::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-OAAY_Help-Debug-780ec2905a03a3e8f4c8.json",
+					"name" : "OAAY_Help",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "OAAY_Help_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-OAAY_Help_autogen-Debug-8ea31b199de373be7a00.json",
+					"name" : "OAAY_Help_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "OAAY_Help_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-OAAY_Help_autogen_timestamp_deps-Debug-c85a91c5439f75cca653.json",
+					"name" : "OAAY_Help_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/JetBrainsProjects/Clion_Projects/OAAY_Help/cmake-build-debug",
+		"source" : "D:/JetBrainsProjects/Clion_Projects/OAAY_Help"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}

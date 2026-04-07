@@ -1,0 +1,22 @@
+# ninja log v6
+15	223	7972803223584878	D:/JetBrainsProjects/Clion_Projects/OAAY_Help/cmake-build-debug/OAAY_Help_autogen/mocs_compilation.cpp	da7e81935b6761d6
+15	223	7972803223584878	OAAY_Help_autogen/timestamp	da7e81935b6761d6
+398	1559	7972803227415880	OAAY_Help.exe	3d19d702b0dd9fa9
+15	223	7972803223584878	OAAY_Help_autogen/mocs_compilation.cpp	da7e81935b6761d6
+15	223	7972803223584878	D:/JetBrainsProjects/Clion_Projects/OAAY_Help/cmake-build-debug/OAAY_Help_autogen/timestamp	da7e81935b6761d6
+205	7557	7972799963425758	CMakeFiles/OAAY_Help.dir/mainwindow.cpp.obj	46d03d19e79624c
+754	4757	7972799782291236	CMakeFiles/OAAY_Help.dir/OAAY_Help_autogen/mocs_compilation.cpp.obj	57997a61619c70a6
+760	4664	7972799782350847	CMakeFiles/OAAY_Help.dir/main.cpp.obj	f440b95b5f3c806d
+200	549	7972793984773388	OAAY_Help_autogen/EWIEGA46WW/qrc_resources.cpp	647ebc3533f677e9
+200	549	7972793984773388	D:/JetBrainsProjects/Clion_Projects/OAAY_Help/cmake-build-debug/OAAY_Help_autogen/EWIEGA46WW/qrc_resources.cpp	647ebc3533f677e9
+555	773	7972793986072682	CMakeFiles/OAAY_Help.dir/OAAY_Help_autogen/EWIEGA46WW/qrc_resources.cpp.obj	639ea757a872c027
+225	398	7972803225685854	CMakeFiles/OAAY_Help.dir/app_icon.rc.obj	cc949a9584007502
+15	253	7972805944481613	OAAY_Help_autogen/timestamp	da7e81935b6761d6
+15	253	7972805944481613	OAAY_Help_autogen/mocs_compilation.cpp	da7e81935b6761d6
+15	253	7972805944481613	D:/JetBrainsProjects/Clion_Projects/OAAY_Help/cmake-build-debug/OAAY_Help_autogen/timestamp	da7e81935b6761d6
+15	253	7972805944481613	D:/JetBrainsProjects/Clion_Projects/OAAY_Help/cmake-build-debug/OAAY_Help_autogen/mocs_compilation.cpp	da7e81935b6761d6
+254	663	7972805949579677	OAAY_Help_autogen/EWIEGA46WW/qrc_resources.cpp	647ebc3533f677e9
+254	663	7972805949579677	D:/JetBrainsProjects/Clion_Projects/OAAY_Help/cmake-build-debug/OAAY_Help_autogen/EWIEGA46WW/qrc_resources.cpp	647ebc3533f677e9
+670	939	7972805951033763	CMakeFiles/OAAY_Help.dir/OAAY_Help_autogen/EWIEGA46WW/qrc_resources.cpp.obj	639ea757a872c027
+663	4485	7972805950962699	CMakeFiles/OAAY_Help.dir/main.cpp.obj	f440b95b5f3c806d
+4485	5557	7972805989190021	OAAY_Help.exe	3d19d702b0dd9fa9

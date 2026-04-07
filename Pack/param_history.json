@@ -1,0 +1,224 @@
+{
+    "2026-04-07": [
+        {
+            "camera_kp": 0,
+            "d_l": 0,
+            "d_r": 0,
+            "i_l": 0,
+            "i_r": 0.006,
+            "note": "",
+            "p_l": 0,
+            "p_r": 0,
+            "param_configs": {
+                "camera_kp": {
+                    "max_val": 1000,
+                    "min_val": 0,
+                    "step": 0.1
+                },
+                "d_l": {
+                    "max_val": 1000,
+                    "min_val": 0,
+                    "step": 0.1
+                },
+                "d_r": {
+                    "max_val": 1000,
+                    "min_val": 0,
+                    "step": 0.1
+                },
+                "i_l": {
+                    "max_val": 1000,
+                    "min_val": 0,
+                    "step": 0.1
+                },
+                "i_r": {
+                    "max_val": 1000,
+                    "min_val": 0,
+                    "step": 0.1
+                },
+                "p_l": {
+                    "max_val": 1000,
+                    "min_val": 0,
+                    "step": 0.1
+                },
+                "p_r": {
+                    "max_val": 1000,
+                    "min_val": 0,
+                    "step": 0.1
+                },
+                "target_speed": {
+                    "max_val": 1000,
+                    "min_val": 0,
+                    "step": 1
+                }
+            },
+            "permanent": true,
+            "target_speed": 0,
+            "time": "23:06:11"
+        },
+        {
+            "camera_kp": 0,
+            "d_l": 0,
+            "d_r": 0,
+            "i_l": 0,
+            "i_r": 0.006,
+            "note": "",
+            "p_l": 0,
+            "p_r": 0,
+            "param_configs": {
+                "camera_kp": {
+                    "max_val": 1000,
+                    "min_val": 0,
+                    "step": 0.1
+                },
+                "d_l": {
+                    "max_val": 1000,
+                    "min_val": 0,
+                    "step": 0.1
+                },
+                "d_r": {
+                    "max_val": 1000,
+                    "min_val": 0,
+                    "step": 0.1
+                },
+                "i_l": {
+                    "max_val": 1000,
+                    "min_val": 0,
+                    "step": 0.1
+                },
+                "i_r": {
+                    "max_val": 1000,
+                    "min_val": 0,
+                    "step": 0.1
+                },
+                "p_l": {
+                    "max_val": 1000,
+                    "min_val": 0,
+                    "step": 0.1
+                },
+                "p_r": {
+                    "max_val": 1000,
+                    "min_val": 0,
+                    "step": 0.1
+                },
+                "target_speed": {
+                    "max_val": 1000,
+                    "min_val": 0,
+                    "step": 1
+                }
+            },
+            "permanent": true,
+            "target_speed": 0,
+            "time": "23:06:11"
+        },
+        {
+            "camera_kp": 0,
+            "d_l": 0,
+            "d_r": 0,
+            "i_l": 0,
+            "i_r": 0,
+            "note": "",
+            "p_l": 0,
+            "p_r": 0,
+            "param_configs": {
+                "camera_kp": {
+                    "max_val": 1000,
+                    "min_val": 0,
+                    "step": 0.1
+                },
+                "d_l": {
+                    "max_val": 1000,
+                    "min_val": 0,
+                    "step": 0.1
+                },
+                "d_r": {
+                    "max_val": 1000,
+                    "min_val": 0,
+                    "step": 0.1
+                },
+                "i_l": {
+                    "max_val": 1000,
+                    "min_val": 0,
+                    "step": 0.1
+                },
+                "i_r": {
+                    "max_val": 1000,
+                    "min_val": 0,
+                    "step": 0.1
+                },
+                "p_l": {
+                    "max_val": 1000,
+                    "min_val": 0,
+                    "step": 0.1
+                },
+                "p_r": {
+                    "max_val": 1000,
+                    "min_val": 0,
+                    "step": 0.1
+                },
+                "target_speed": {
+                    "max_val": 1000,
+                    "min_val": 0,
+                    "step": 1
+                }
+            },
+            "permanent": true,
+            "target_speed": 0,
+            "time": "23:06:08"
+        },
+        {
+            "camera_kp": 0,
+            "d_l": 0,
+            "d_r": 0,
+            "i_l": 0,
+            "i_r": 0,
+            "note": "",
+            "p_l": 0,
+            "p_r": 0,
+            "param_configs": {
+                "camera_kp": {
+                    "max_val": 1000,
+                    "min_val": 0,
+                    "step": 0.1
+                },
+                "d_l": {
+                    "max_val": 1000,
+                    "min_val": 0,
+                    "step": 0.1
+                },
+                "d_r": {
+                    "max_val": 1000,
+                    "min_val": 0,
+                    "step": 0.1
+                },
+                "i_l": {
+                    "max_val": 1000,
+                    "min_val": 0,
+                    "step": 0.1
+                },
+                "i_r": {
+                    "max_val": 1000,
+                    "min_val": 0,
+                    "step": 0.1
+                },
+                "p_l": {
+                    "max_val": 1000,
+                    "min_val": 0,
+                    "step": 0.1
+                },
+                "p_r": {
+                    "max_val": 1000,
+                    "min_val": 0,
+                    "step": 0.1
+                },
+                "target_speed": {
+                    "max_val": 1000,
+                    "min_val": 0,
+                    "step": 1
+                }
+            },
+            "permanent": true,
+            "target_speed": 0,
+            "time": "23:06:04"
+        }
+    ]
+}

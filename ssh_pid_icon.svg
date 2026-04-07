@@ -1,0 +1,29 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <style>
+      .bg { fill: #111111; }
+      .line { stroke: #FF8C2A; stroke-width: 48; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+      .thin { stroke: #FF8C2A; stroke-width: 30; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+      .solid { fill: #FF8C2A; }
+      .txt { fill: #FF8C2A; font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 128px; font-weight: 700; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="40" y="40" width="944" height="944" rx="180" />
+
+  <rect class="line" x="168" y="196" width="688" height="464" rx="72" />
+
+  <path class="line" d="M304 368 L416 448 L304 528" />
+  <path class="line" d="M488 536 H632" />
+
+  <path class="thin" d="M352 748 C470 668, 554 668, 672 748" />
+  <circle class="thin" cx="352" cy="748" r="26" />
+  <circle class="thin" cx="512" cy="704" r="26" />
+  <circle class="thin" cx="672" cy="748" r="26" />
+
+  <rect class="line" x="422" y="740" width="180" height="160" rx="40" />
+  <text class="txt" x="512" y="854" text-anchor="middle">PID</text>
+
+  <path class="line" d="M738 820 L850 820" />
+  <path class="line" d="M804 776 L850 820 L804 864" />
+</svg>

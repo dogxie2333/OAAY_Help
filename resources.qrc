@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/icons">
+    <file>ICON/ssh_pid_icon.ico</file>
+    <file>ICON/ssh_pid_icon.svg</file>
+  </qresource>
+</RCC>

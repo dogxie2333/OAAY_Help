@@ -1,0 +1,32 @@
+[
+{
+  "directory": "D:/JetBrainsProjects/Clion_Projects/OAAY_Help/cmake-build-debug",
+  "command": "\"D:\\Clion\\CLion 2025.1.3\\bin\\mingw\\bin\\g++.exe\" -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -isystem D:/JetBrainsProjects/Clion_Projects/OAAY_Help/cmake-build-debug/OAAY_Help_autogen/include -isystem D:/QT/qtins/6.10.2/mingw_64/include/QtCore -isystem D:/QT/qtins/6.10.2/mingw_64/include -isystem D:/QT/qtins/6.10.2/mingw_64/mkspecs/win32-g++ -isystem D:/QT/qtins/6.10.2/mingw_64/include/QtWidgets -isystem D:/QT/qtins/6.10.2/mingw_64/include/QtGui -isystem D:/QT/qtins/6.10.2/mingw_64/include/QtNetwork -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\OAAY_Help.dir\\OAAY_Help_autogen\\mocs_compilation.cpp.obj -c D:\\JetBrainsProjects\\Clion_Projects\\OAAY_Help\\cmake-build-debug\\OAAY_Help_autogen\\mocs_compilation.cpp",
+  "file": "D:/JetBrainsProjects/Clion_Projects/OAAY_Help/cmake-build-debug/OAAY_Help_autogen/mocs_compilation.cpp",
+  "output": "D:/JetBrainsProjects/Clion_Projects/OAAY_Help/cmake-build-debug/CMakeFiles/OAAY_Help.dir/OAAY_Help_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "D:/JetBrainsProjects/Clion_Projects/OAAY_Help/cmake-build-debug",
+  "command": "\"D:\\Clion\\CLion 2025.1.3\\bin\\mingw\\bin\\g++.exe\" -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -isystem D:/JetBrainsProjects/Clion_Projects/OAAY_Help/cmake-build-debug/OAAY_Help_autogen/include -isystem D:/QT/qtins/6.10.2/mingw_64/include/QtCore -isystem D:/QT/qtins/6.10.2/mingw_64/include -isystem D:/QT/qtins/6.10.2/mingw_64/mkspecs/win32-g++ -isystem D:/QT/qtins/6.10.2/mingw_64/include/QtWidgets -isystem D:/QT/qtins/6.10.2/mingw_64/include/QtGui -isystem D:/QT/qtins/6.10.2/mingw_64/include/QtNetwork -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\OAAY_Help.dir\\main.cpp.obj -c D:\\JetBrainsProjects\\Clion_Projects\\OAAY_Help\\main.cpp",
+  "file": "D:/JetBrainsProjects/Clion_Projects/OAAY_Help/main.cpp",
+  "output": "D:/JetBrainsProjects/Clion_Projects/OAAY_Help/cmake-build-debug/CMakeFiles/OAAY_Help.dir/main.cpp.obj"
+},
+{
+  "directory": "D:/JetBrainsProjects/Clion_Projects/OAAY_Help/cmake-build-debug",
+  "command": "\"D:\\Clion\\CLion 2025.1.3\\bin\\mingw\\bin\\g++.exe\" -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -isystem D:/JetBrainsProjects/Clion_Projects/OAAY_Help/cmake-build-debug/OAAY_Help_autogen/include -isystem D:/QT/qtins/6.10.2/mingw_64/include/QtCore -isystem D:/QT/qtins/6.10.2/mingw_64/include -isystem D:/QT/qtins/6.10.2/mingw_64/mkspecs/win32-g++ -isystem D:/QT/qtins/6.10.2/mingw_64/include/QtWidgets -isystem D:/QT/qtins/6.10.2/mingw_64/include/QtGui -isystem D:/QT/qtins/6.10.2/mingw_64/include/QtNetwork -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\OAAY_Help.dir\\mainwindow.cpp.obj -c D:\\JetBrainsProjects\\Clion_Projects\\OAAY_Help\\mainwindow.cpp",
+  "file": "D:/JetBrainsProjects/Clion_Projects/OAAY_Help/mainwindow.cpp",
+  "output": "D:/JetBrainsProjects/Clion_Projects/OAAY_Help/cmake-build-debug/CMakeFiles/OAAY_Help.dir/mainwindow.cpp.obj"
+},
+{
+  "directory": "D:/JetBrainsProjects/Clion_Projects/OAAY_Help/cmake-build-debug",
+  "command": "\"D:\\Clion\\CLion 2025.1.3\\bin\\mingw\\bin\\windres.exe\" -O coff -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -I D:/JetBrainsProjects/Clion_Projects/OAAY_Help/cmake-build-debug/OAAY_Help_autogen/include -I D:/QT/qtins/6.10.2/mingw_64/include/QtCore -I D:/QT/qtins/6.10.2/mingw_64/include -I D:/QT/qtins/6.10.2/mingw_64/mkspecs/win32-g++ -I D:/QT/qtins/6.10.2/mingw_64/include/QtWidgets -I D:/QT/qtins/6.10.2/mingw_64/include/QtGui -I D:/QT/qtins/6.10.2/mingw_64/include/QtNetwork D:\\JetBrainsProjects\\Clion_Projects\\OAAY_Help\\app_icon.rc CMakeFiles\\OAAY_Help.dir\\app_icon.rc.obj",
+  "file": "D:/JetBrainsProjects/Clion_Projects/OAAY_Help/app_icon.rc",
+  "output": "D:/JetBrainsProjects/Clion_Projects/OAAY_Help/cmake-build-debug/CMakeFiles/OAAY_Help.dir/app_icon.rc.obj"
+},
+{
+  "directory": "D:/JetBrainsProjects/Clion_Projects/OAAY_Help/cmake-build-debug",
+  "command": "\"D:\\Clion\\CLion 2025.1.3\\bin\\mingw\\bin\\g++.exe\" -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -isystem D:/JetBrainsProjects/Clion_Projects/OAAY_Help/cmake-build-debug/OAAY_Help_autogen/include -isystem D:/QT/qtins/6.10.2/mingw_64/include/QtCore -isystem D:/QT/qtins/6.10.2/mingw_64/include -isystem D:/QT/qtins/6.10.2/mingw_64/mkspecs/win32-g++ -isystem D:/QT/qtins/6.10.2/mingw_64/include/QtWidgets -isystem D:/QT/qtins/6.10.2/mingw_64/include/QtGui -isystem D:/QT/qtins/6.10.2/mingw_64/include/QtNetwork -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\OAAY_Help.dir\\OAAY_Help_autogen\\EWIEGA46WW\\qrc_resources.cpp.obj -c D:\\JetBrainsProjects\\Clion_Projects\\OAAY_Help\\cmake-build-debug\\OAAY_Help_autogen\\EWIEGA46WW\\qrc_resources.cpp",
+  "file": "D:/JetBrainsProjects/Clion_Projects/OAAY_Help/cmake-build-debug/OAAY_Help_autogen/EWIEGA46WW/qrc_resources.cpp",
+  "output": "D:/JetBrainsProjects/Clion_Projects/OAAY_Help/cmake-build-debug/CMakeFiles/OAAY_Help.dir/OAAY_Help_autogen/EWIEGA46WW/qrc_resources.cpp.obj"
+}
+]
